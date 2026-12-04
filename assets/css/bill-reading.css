@@ -1,0 +1,77 @@
+.bill-reading,
+.law-sources {
+  margin: 1.25rem 0;
+  padding: 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+.bill-reading > summary,
+.law-sources > summary {
+  padding: 1rem 0.25rem;
+  color: var(--link);
+  font-size: 1.05rem;
+  font-weight: 600;
+  cursor: pointer;
+  min-height: 44px;
+}
+.bill-reading > summary:focus-visible,
+.law-sources > summary:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+}
+.bill-reading[open] > summary,
+.law-sources[open] > summary {
+  border-bottom: 1px solid var(--line-soft);
+}
+.bill-reading > .tab-row { margin-top: 1rem; }
+.law-numbering { margin: 0 0 1.25rem; max-width: var(--max-measure); color: var(--ink-soft); font-size: 0.95rem; }
+.law-sources > :not(summary) { margin-left: 0.25rem; margin-right: 0.25rem; }
+.law-sources > .sources-title { margin-top: 1.25rem; }
+.law-town-return { margin: 0 0 1rem; }
+.law-town-return a { display: inline-flex; align-items: center; min-height: 44px; }
+.law-cost-example { margin: 1.25rem 0; max-width: var(--max-measure); border-block: 1px solid var(--line); }
+.law-cost-example > summary {
+  padding-block: 1rem;
+  padding-inline-start: .25rem;
+  color: var(--link);
+  font-size: 1.05rem;
+  font-weight: 600;
+  cursor: pointer;
+  min-height: 44px;
+}
+.law-cost-example > summary:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+.law-cost-example[open] > summary { border-bottom: 1px solid var(--line-soft); }
+.law-cost-example-body { padding: .75rem .25rem; overflow-wrap: anywhere; }
+.law-cost-example-body p { margin: 0 0 .85rem; }
+.law-cost-example-body ul { padding-inline-start: 1.35em; margin: 0 0 .85rem; }
+.law-cost-example-body li { margin-block: .35rem; }
+.law-cost-calculator { margin-block: 1rem; padding: .85rem; border: 1px solid var(--line); background: var(--paper-raised); }
+.law-cost-calculator h3 { margin: 0 0 .6rem; }
+.law-cost-calculator label { display: block; font-weight: 600; margin-top: .75rem; }
+.law-cost-calculator input,
+.law-cost-calculator button {
+  display: block;
+  font: inherit;
+  width: 100%;
+  max-width: 24rem;
+  min-height: 44px;
+  padding: .45rem .6rem;
+  margin-top: .35rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  color: var(--ink);
+  background: var(--paper);
+}
+.law-cost-calculator button { margin-block: .85rem; color: var(--link); font-weight: 600; cursor: pointer; white-space: normal; }
+.law-cost-calculator :is(input, button):focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+.law-cost-calculator #childcare-calculation:empty { margin: 0; }
+@media print {
+  .bill-reading { display: block; margin: 0; border: 0; }
+  .bill-reading > summary,
+  .law-sources > summary,
+  .law-town-return { display: none !important; }
+  .bill-reading::details-content,
+  .law-sources::details-content { display: block; content-visibility: visible; }
+  .bill-reading > #panel-text { display: block !important; }
+  .law-cost-example { display: none !important; }
+}

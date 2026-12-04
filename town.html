@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="assets/js/theme.js?v=f1fb14f0e1"></script>
+<title>Explore the town — Project ’27 to ’29</title>
+<meta name="description" content="Explore the places connected to the project's bills and amendments.">
+<link rel="stylesheet" href="assets/css/style.css?v=3d8802bd6b">
+<link rel="stylesheet" href="assets/css/town-atlas.css">
+<link rel="stylesheet" href="assets/css/town-reader.css">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/mark-project2729-small-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="assets/img/mark-project2729-small-48.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/img/touch-project2729-180.png">
+<meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111b2e" media="(prefers-color-scheme: dark)">
+</head>
+<body class="town-layout-body" data-page="town" data-town-view="map">
+<a class="skip-link" href="#main">Skip to content</a>
+<div id="site-header"></div>
+<noscript><p class="load-error">This page needs JavaScript. The same bills are listed at <a href="bills.html">all 100 bills</a>.</p></noscript>
+
+<header class="town-layout-bar">
+  <div class="town-layout-heading">
+    <div><h1 id="town-view-title" tabindex="-1">Explore the town</h1>
+    <p id="town-view-hint">Choose a building on the map or explore by topic.</p></div>
+  </div>
+  <nav class="town-layout-actions" aria-label="Town controls">
+    <button id="town-fit" type="button">Whole town</button>
+    <div class="town-view-toggle" role="group" aria-label="Explore as a map or list">
+      <button id="town-view-map" type="button" aria-pressed="true">Map</button>
+      <button id="town-view-list" type="button" aria-pressed="false">List</button>
+    </div>
+    <details id="town-exploration" class="town-exploration">
+      <summary>Your exploration<span id="town-visited-summary" hidden></span></summary>
+      <div class="town-exploration-panel">
+        <div class="town-layout-counts" aria-label="Exploration progress">
+          <div class="town-layout-metric"><span id="town-bill-count" class="town-layout-number">0 / 100</span><span>Bills identified</span></div>
+          <div class="town-layout-metric"><span id="town-amendment-count" class="town-layout-number">0 / 5</span><span>Amendments identified</span></div>
+          <div class="town-layout-metric"><span id="town-place-count" class="town-layout-number">0 / 80</span><span>Places visited</span></div>
+        </div>
+        <p>Visits are saved in this browser.</p>
+        <button id="town-reset" type="button">Start over</button>
+      </div>
+    </details>
+  </nav>
+</header>
+<main id="main" class="town-layout-main" tabindex="-1">
+  <div id="town-map" class="town-atlas" aria-label="Town map. Choose a building or topic to explore."></div>
+  <section id="town-list-view" aria-label="Explore the town by topic and place" hidden></section>
+  <details id="town-map-key" class="town-map-key" open>
+    <summary>Map key and controls</summary>
+    <ul>
+      <li><svg viewBox="0 0 32 16" aria-hidden="true"><path d="M1 5h30M1 11h30"/></svg><span>Road</span></li>
+      <li><svg viewBox="0 0 32 16" aria-hidden="true"><path d="M1 5h30M1 11h30M5 2v12M12 2v12M19 2v12M26 2v12"/></svg><span>Railway</span></li>
+      <li><svg viewBox="0 0 32 16" aria-hidden="true"><path d="M1 8h30" stroke-dasharray="4 3"/></svg><span>Boundary</span></li>
+      <li><svg viewBox="0 0 32 16" aria-hidden="true"><path d="M1 5q4-4 8 0t8 0t8 0t6 0M1 12q4-4 8 0t8 0t8 0t6 0"/></svg><span>Water</span></li>
+      <li><svg viewBox="0 0 32 16" aria-hidden="true"><rect x="2" y="2" width="28" height="12" fill="#fff"/></svg><span>Unvisited building</span></li>
+      <li><svg viewBox="0 0 32 16" aria-hidden="true"><rect x="2" y="2" width="28" height="12" fill="#e2d2bd"/></svg><span>Visited building</span></li>
+    </ul>
+    <p>Visited buildings take on colors based on their use, not the policy topics they represent.</p>
+    <p id="town-mouse-help"><strong>Mouse shortcuts:</strong> Hover over a building to see its name. Double-click empty map space or hold Ctrl or Command while scrolling over the map to zoom. Scroll normally to move the page.</p>
+    <p id="town-keyboard-help"><strong>Keyboard:</strong> Focus the map, then use the arrow keys to move, + or − to zoom, and Home to fit the whole town. Use the topic buttons or List to explore buildings.</p>
+  </details>
+  <aside id="town-complete" class="atlas-complete" tabindex="-1" role="status" aria-live="polite" hidden>
+    <span class="atlas-complete-mark" aria-hidden="true">✓</span>
+    <div>
+      <h2>Town explored</h2>
+      <p id="town-complete-text">You visited all 80 places.</p>
+      <p class="atlas-complete-next">Continue your journey by reading about the <a href="three-promises.html">3 Promises</a> this project delivers.</p>
+    </div>
+  </aside>
+  <div id="town-confetti" class="atlas-confetti" aria-hidden="true"></div>
+</main>
+<div class="town-layout-status" aria-label="Town status">
+  <p id="town-status" role="status" aria-live="polite">Choose a building or topic to explore.</p>
+</div>
+<dialog id="town-card-panel" aria-labelledby="town-card-title" aria-describedby="town-card-context">
+  <header class="town-card-header">
+    <div><p id="town-card-context"></p><h2 id="town-card-title"></h2></div>
+    <button id="town-card-close" type="button" autofocus>Close</button>
+  </header>
+  <div id="town-card-content"></div>
+</dialog>
+<div id="site-footer"></div>
+<script src="data/site-data.js?v=d9b2225560"></script>
+<script src="assets/js/gate.js?v=95018b2cc6"></script>
+<script src="assets/js/markdown.js?v=96c22844af"></script>
+<script src="assets/js/nav.js?v=17bcb59af7"></script>
+<script src="assets/js/town-icons.js?v=a71b719114"></script>
+<script src="assets/js/town-places.js?v=6f1e9475a5"></script>
+<script src="assets/js/town-topics.js?v=2b918669b6"></script>
+<script src="assets/js/town-scenery.js?v=22855cacbb"></script>
+<script src="assets/js/town-card-data.js?v=bcbe7e4fde"></script>
+<script src="assets/js/town-connections.js?v=cc525ba761"></script>
+<script src="assets/js/town-atlas.js?v=bb65ffc29b"></script>
+<script src="assets/js/town-reader.js?v=704428df59"></script>
+<script src="assets/js/town-explore.js?v=7face519c1"></script>
+</body>
+</html>
