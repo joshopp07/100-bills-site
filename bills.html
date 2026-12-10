@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="assets/js/theme.js?v=f1fb14f0e1"></script>
+<title>100 bills in 100 days — Project ’27 to ’29</title>
+<meta name="description" content="Browse model federal bills, constitutional amendments, and procedural rules.">
+<link rel="stylesheet" href="assets/css/style.css?v=35fe5dfd73">
+<link rel="stylesheet" href="assets/css/bills.css?v=5a35c74dc0">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/mark-project2729-small-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="assets/img/mark-project2729-small-48.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/img/touch-project2729-180.png">
+<meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111b2e" media="(prefers-color-scheme: dark)">
+<meta property="og:site_name" content="Project ’27 to ’29">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://project27to29.org/bills.html">
+<meta property="og:title" content="100 bills in 100 days — Project ’27 to ’29">
+<meta property="og:description" content="Browse model federal bills, constitutional amendments, and procedural rules.">
+<meta property="og:image" content="https://project27to29.org/assets/img/og-project2729.png">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="1024">
+<meta property="og:image:alt" content="Project ’27 to ’29: Fairness, affordability, and integrity.">
+<meta name="twitter:card" content="summary">
+</head>
+<body data-page="bills">
+<a class="skip-link" href="#main">Skip to content</a>
+<div id="site-header"></div>
+
+<main id="main" tabindex="-1">
+  <noscript><div class="wrap"><p class="load-error">This page needs JavaScript. Turn it on and reload.</p></div></noscript>
+  <div class="wrap bills-header page-mark-header">
+    <header class="page-mark-intro">
+      <h1 class="law-title">100 bills in 100 days</h1>
+      <p class="law-tagline">Browse model federal legislation by topic. Each measure has one main topic; the topic filter also finds related proposals.</p>
+    </header>
+    <img class="page-mark bills-mark" src="assets/img/mark-100bills-480.png" srcset="assets/img/mark-100bills-960.png 2x" width="480" height="480" alt="">
+  </div>
+  <div class="wrap bills-browser">
+    <form class="bills-filters" id="bills-filters" role="search" aria-label="Filter the catalog">
+      <label class="bills-query">Find a title or subject<input type="search" id="bills-query" name="q" placeholder="e.g. housing, ambulance, voting" autocomplete="off"></label>
+      <label>Topic<select name="topic" id="bills-topic"><option value="">All topics</option></select></label>
+      <button type="button" class="btn bills-more" id="bills-more" aria-expanded="false" aria-controls="bills-secondary">More filters</button>
+      <div class="bills-secondary" id="bills-secondary">
+        <label>Drafting stage<select name="stage" id="bills-stage"><option value="">All stages</option></select></label>
+        <label>Promise<select name="promise" id="bills-promise"><option value="">Any promise</option></select></label>
+      </div>
+      <button type="button" class="btn" id="bills-reset">Clear filters</button>
+      <p class="bills-active-filters" id="bills-active-filters" hidden></p>
+    </form>
+    <p id="bills-count" class="bills-count" role="status" aria-live="polite"></p>
+    <p class="bills-search-link">For a policy question or specific bill section, <a id="catalog-site-search" href="search.html">search the whole site</a>.</p>
+    <div id="bills-family-context"></div>
+    <div class="bills-tools" id="bills-view-control" hidden>
+      <div class="bills-view">
+        <label for="bills-view">View</label>
+        <select id="bills-view" aria-controls="bills-results">
+          <option value="list">Bill Titles</option>
+          <option value="cards" selected>How Bills deliver the 3 promises</option>
+        </select>
+      </div>
+    </div>
+    <div id="bills-results"></div>
+    <section class="bills-readiness" id="bills-readiness" aria-labelledby="bills-readiness-title" hidden>
+      <h2 id="bills-readiness-title"></h2>
+      <ul id="bills-readiness-counts" class="bills-readiness-counts"></ul>
+      <p>Reviews are conducted by AI and do not establish legal validity.</p>
+    </section>
+    <details class="bills-stages" id="bill-stages">
+      <summary>What the drafting stages mean</summary>
+      <p id="bills-related-measures"></p>
+      <div id="bills-stage-explanations"></div>
+      <p><a href="page.html?p=methodology">Read how the bills are written and reviewed.</a></p>
+    </details>
+  </div>
+</main>
+
+<div id="site-footer"></div>
+
+<script src="assets/js/markdown.js?v=96c22844af"></script>
+<script src="data/site-data.js?v=4d488ac3a4"></script>
+<script src="assets/js/gate.js?v=95018b2cc6"></script>
+<script src="assets/js/nav.js?v=2012e6d0fa"></script>
+<script src="assets/js/town-places.js?v=1aa3b0a1b4"></script>
+<script src="assets/js/town-topics.js?v=07069ea916"></script>
+<script src="assets/js/bill-catalog-topics.js?v=b72a6f6c1f"></script>
+<script src="assets/js/bill-catalog-impact.js?v=e0283abeeb"></script>
+<script src="assets/js/bills-page.js?v=27c59eb000"></script>
+</body>
+</html>
