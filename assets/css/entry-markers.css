@@ -1,0 +1,43 @@
+.entry-town-preview { aspect-ratio: 4800 / 5900; }
+.entry-town-preview picture { top: 27.966102%; height: 55.932203%; }
+.entry-leaders-small { display: block; }
+.entry-leaders-narrow { display: none; }
+.entry-leaders-wide { display: none; }
+.entry-map-label-1 { left: 16.666667%; top: 51.016949%; }
+.entry-map-label-2 { left: 50.000000%; top: 88.474576%; }
+.entry-map-label-3 { left: 50.000000%; top: 11.864407%; }
+.entry-map-label-4 { left: 83.333333%; top: 36.949153%; }
+.entry-map-label-5 { left: 16.666667%; top: 89.830508%; }
+.entry-map-label-6 { left: 83.333333%; top: 11.864407%; }
+.entry-map-label-7 { left: 83.333333%; top: 89.830508%; }
+.entry-map-label-8 { left: 16.666667%; top: 11.864407%; }
+@media (min-width: 22.5rem) {
+  .entry-town-preview { aspect-ratio: 4800 / 5200; }
+  .entry-town-preview picture { top: 18.269231%; height: 63.461538%; }
+  .entry-leaders-small { display: none; }
+  .entry-leaders-narrow { display: block; }
+  .entry-leaders-wide { display: none; }
+  .entry-map-label-1 { left: 16.666667%; top: 44.423077%; }
+  .entry-map-label-2 { left: 50.000000%; top: 87.500000%; }
+  .entry-map-label-3 { left: 50.000000%; top: 11.250000%; }
+  .entry-map-label-4 { left: 83.333333%; top: 34.384615%; }
+  .entry-map-label-5 { left: 16.666667%; top: 88.461538%; }
+  .entry-map-label-6 { left: 83.333333%; top: 11.250000%; }
+  .entry-map-label-7 { left: 83.333333%; top: 88.461538%; }
+  .entry-map-label-8 { left: 16.666667%; top: 11.250000%; }
+}
+@media (min-width: 40rem) {
+  .entry-town-preview { aspect-ratio: 4800 / 3300; }
+  .entry-town-preview picture { top: 0.000000%; height: 100.000000%; }
+  .entry-leaders-small { display: none; }
+  .entry-leaders-narrow { display: none; }
+  .entry-leaders-wide { display: block; }
+  .entry-map-label-1 { left: 86.250000%; top: 51.515152%; }
+  .entry-map-label-2 { left: 43.958333%; top: 93.030303%; }
+  .entry-map-label-3 { left: 50.000000%; top: 5.151515%; }
+  .entry-map-label-4 { left: 84.791667%; top: 33.333333%; }
+  .entry-map-label-5 { left: 14.583333%; top: 65.303030%; }
+  .entry-map-label-6 { left: 77.083333%; top: 7.272727%; }
+  .entry-map-label-7 { left: 78.958333%; top: 93.030303%; }
+  .entry-map-label-8 { left: 24.583333%; top: 6.363636%; }
+}
