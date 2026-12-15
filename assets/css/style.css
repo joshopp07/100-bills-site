@@ -892,20 +892,6 @@ mark { background: var(--hl-bg); color: inherit; padding: 0 0.1em; }
   .zoom-meta { grid-column: 1; grid-row: auto; }
 }
 
-body.locked { overflow: hidden; }
-.gate { position: fixed; inset: 0; z-index: 3000; background: var(--paper); display: flex; align-items: center; justify-content: center; padding: 1.5rem; }
-.gate-card { width: 100%; max-width: 22rem; background: var(--paper-raised); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.8rem 1.6rem; display: flex; flex-direction: column; gap: 0.6rem; }
-.gate-main { width: 100%; max-width: 22rem; }
-.gate-title { font-family: var(--display); font-size: 1.4rem; font-weight: 700; margin: 0; line-height: 1.3; }
-.gate-line { margin: 0 0 0.6rem; color: var(--ink-soft); font-size: 0.93rem; }
-.gate-label { font-size: 0.8rem; color: var(--ink-faint); }
-.gate-input { font: inherit; padding: 0.6rem 0.7rem; border: 1px solid var(--line-control); border-radius: var(--radius); background: var(--paper); color: var(--ink); }
-.gate-remember { font-size: 0.85rem; color: var(--ink-soft); display: flex; gap: 0.4rem; align-items: center; }
-.gate-btn { margin-top: 0.4rem; cursor: pointer; }
-.gate-btn:disabled { opacity: 0.7; cursor: progress; }
-.gate-input[aria-invalid="true"] { border-color: var(--error); }
-.gate-error { margin: 0.4rem 0 0; color: var(--error); font-size: 0.88rem; }
-
 .countdown { white-space: nowrap; }
 .countdown-num {
   font-family: var(--display);
@@ -919,8 +905,6 @@ body.locked { overflow: hidden; }
 
 .site-title { display: inline-flex; align-items: center; gap: 0.6rem; }
 .site-mark { display: block; flex: none; }
-.gate-mark { align-self: center; margin-bottom: 0.4rem; }
-.gate-title, .gate-subtitle, .gate-line { text-align: center; }
 .home-banner {
   --banner-gold: #f4c55c;
   position: relative;
@@ -996,8 +980,6 @@ body.locked { overflow: hidden; }
   @keyframes intro-cue { 0%, 60%, 100% { transform: translateY(0); } 30% { transform: translateY(6px); } }
 }
 .site-title-main { font-family: var(--display); font-weight: 600; font-size: 1.05rem; letter-spacing: 0.01em; white-space: nowrap; }
-.gate-subtitle { font-size: 0.92rem; color: var(--ink-faint); margin-top: -0.3rem; }
-
 .promise-cards { margin-top: 0.4rem; }
 .shuffle { margin: 1.6rem 0 0.4rem; max-width: 48rem; }
 .shuffle-button { display: inline-flex; align-items: center; gap: 0.5rem; cursor: pointer; }
